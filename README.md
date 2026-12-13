@@ -2,7 +2,7 @@
 
 **Roadmap interativo e gratuito de estudos em Cibersegurança, totalmente em português.**
 
-> **[Acessar a plataforma ao vivo →]((https://zerotosec.vercel.app/))**
+> **[[Acessar a plataforma ao vivo →](https://zerotosec.vercel.app/)]**
 
 ---
 
